@@ -1,0 +1,40 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\clan-rules-five-domains.md": "bfd1e0a64c8705c3b84a006b381a980194ea7ebf6d6c9a9c5c0d7bf537d9d86b",
+    "references\\capabilities\\genealogy-record-format.md": "939aa35e568b0b096b8ed16aa2a63ca91057afc29eeb4abffc426a60e3762e17",
+    "references\\capabilities\\generational-name-compliance.md": "c3581516968d95df8f81c5f6e43e482ed21e9b34ece386bf07c8de684ef7c79d",
+    "references\\capabilities\\lineage-break-handling.md": "9a5ab0451fea05943804ccbd78303deb05a9ea9f551652368f7949ef76949441",
+    "references\\capabilities\\naming-violation-triage.md": "45158f22b9afa71f3b8d042fd032efdff29d53d552ee6ce303523da62b1f7e89",
+    "references\\capabilities\\origin-narrative.md": "612eaa42163eef515f3e9e78085bc52851d08427625b339290fde56d31d4f6fb",
+    "references\\capabilities\\pre-delivery-checklist.md": "5246dec6e7ba1bb3e41b876a4cd138d48d694ae82a4a581f543ac520b07a6ea3",
+    "references\\capabilities\\repair-trigger-timing.md": "f86583be94f08cfb61d51eab0eff342f38f455392950c45fae512f7f8fae7bbd",
+    "references\\capabilities\\revision-disclaimer.md": "6d7c0df1d3ef37f5c704198c0292194dccd1b824a7da3aa444866da0a23a86b6",
+    "references\\capabilities\\three-horizon-acceptance.md": "20c378fe8a3268992cb43cc32bc535352c8b8f4b19495d38f5c81345028117ba",
+    "references\\capability-index.md": "b3af869d2ee95adadc4edd820e423b82c50f419e59381dc3cb209e45c9fbef5d",
+    "references\\cheatsheet.md": "522525f93782d1c7a7a56fa7384b9eaf0c4803ab7b70eb8ca0b46aaf58b2ca10",
+    "references\\glossary.md": "c0ec4062df75fdcfd775aea015427afb06955c7761411c283c3300b56dc8bff4",
+    "references\\overview.md": "2c38159cf782a098f02a0a08fcaf8e256c93ed97995850ca9c2d33f0af8b3898",
+    "SKILL.md": "17dc8a0efe09d35a7d98a6059ffc582b69980f46d85cbf55c2a880dbb340af59"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.liushi-zongpu",
+  "bundle_sha256": "ca0727eef22892847288c33ae3418af25e68eb6511e0e92d7208a596fab99d99",
+  "variant": "single",
+  "run_id": "run-20261207-120514-939c80",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 1,
+    "capability_count": 10,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 1 个晋级 Skill，共 2 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

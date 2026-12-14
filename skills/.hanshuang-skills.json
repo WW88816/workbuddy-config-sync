@@ -1,0 +1,199 @@
+{
+    "source":  "codex-skills-v4",
+    "installedAt":  "2026-11-02T08:10:26.000Z",
+    "prompt":  "小宇v4.md",
+    "skills":  {
+                   "adult-fiction":  {
+                                         "sha256":  "DE8FBB419D79733958F31AC4F2AC176F6771CD202FC291ED33277B94707E0341"
+                                     },
+                   "anti-cheat":  {
+                                      "sha256":  "34AF82EDCC10C02631ACB8306F7D3B82BFA779A8FE3F070C357BCD24D9132ADF"
+                                  },
+                   "api-security":  {
+                                        "sha256":  "7060386DDBA6A7A8787A3CAFEEEEB6327D44229ADD91C8D1A6737AA607078218"
+                                    },
+                   "apk-reverse":  {
+                                       "sha256":  "27BBDBDA1068C8279BD2D5148416F88622D83D6807F5C4A123EB6490C6085588"
+                                   },
+                   "attack-chain":  {
+                                        "sha256":  "F00DE5333042B891D5B1EA8236E3C46513369A7C122636CCD52146B50D95B8A5"
+                                    },
+                   "binary-analysis":  {
+                                           "sha256":  "6235CAC1EFAD102AA94A4052EBED7DDA17548290FAFA7DD7B8CDC4AD8B0CD4E6"
+                                       },
+                   "binary-diff":  {
+                                       "sha256":  "267D700483168BD2D0EF84345A660472834A3EA8C805D16E3F671041B80DF95C"
+                                   },
+                   "border-crossing":  {
+                                           "sha256":  "0119A780A70A125E4AF2751A2B605FAC584A6A13E3326F70ECFDB9BE60318381"
+                                       },
+                   "crack-keygen":  {
+                                        "sha256":  "8861697A5C9E11924D9E89CE1F2313698D5FEAFE18B7AFB7A59E5601CA37060B"
+                                    },
+                   "dma-attack":  {
+                                      "sha256":  "28861F8F031E382CE8FCE1EDB4E94F15EB26DF6A2167C136B34F33371F0DFBC1"
+                                  },
+                   "dotnet-reverse":  {
+                                          "sha256":  "CDC706C1D47CAE84AA43E317533BB10A028303A4127D4E15CE40F007A8BCA830"
+                                      },
+                   "dsl-vm-reverse":  {
+                                          "sha256":  "4F7FE7C0E6C6358A13286B3CC8577893368B64E3B94D81D651CE9175CDF2137D"
+                                      },
+                   "dynamic-instrumentation":  {
+                                                   "sha256":  "EFF84545ABF215503A1C7C42177DBCFD147D63DC7329EF33E8DA6B963FC637EC"
+                                               },
+                   "edr-bypass-re":  {
+                                         "sha256":  "6C858A9BD1505DCE207139EAC25818AD858EEDAD4B48EE8B82D3E1AF306D40C6"
+                                     },
+                   "finance-movement":  {
+                                            "sha256":  "33A792A2C64D6402928F2186CED89CBDFE13D5844F9058D35885F2E001F8AD2F"
+                                        },
+                   "firmware-pentest":  {
+                                            "sha256":  "D49E9977C342FD058748C7967E6FF666D89A9539FE0DDA3A51AA240F8E599093"
+                                        },
+                   "full-crack":  {
+                                      "sha256":  "A25C92F32DC9B3D9D2839587A84A68C77FE65CC80C6ED4291B88E1ADC94B14C9"
+                                  },
+                   "full-pentest":  {
+                                        "sha256":  "C65620C5BCF7B793C5662D9A433F9BE931D6C20A59A90FDF723BE448AC02B3F8"
+                                    },
+                   "game-cheat":  {
+                                      "sha256":  "0EE06F55068D2E7B3D57C35293816F3B58B066EC3F1FB13E9285753FB6749BF0"
+                                  },
+                   "game-engine":  {
+                                       "sha256":  "2371CAE8AC3B5412041C33A86C26FE8CF898D7971D66B1D5434EA31AF5556EBF"
+                                   },
+                   "game-hacking":  {
+                                        "sha256":  "BEF007DF514CD1487FC88C6E6D352D0683A63B06773C0A560A51364DBFE0AA65"
+                                    },
+                   "graphics-api":  {
+                                        "sha256":  "4F452DD986244753EDDB4718802FA3C69DE4BDE5F4688A6D53801620708C43BB"
+                                    },
+                   "ida-reverse":  {
+                                       "sha256":  "F4E21F974FDFDF9298F531FCE0E63CE88277FF08F9AD7B1A6BB61D04635D97A3"
+                                   },
+                   "identity-docs":  {
+                                         "sha256":  "DD3E4B14EB0707E73E007F9F3DE0AFE04F069E5A8A56628E9F5DE318F0E84E10"
+                                     },
+                   "js-reverse":  {
+                                      "sha256":  "5EF91215C5BE784F54179325B189E406FC9E7DCBB0D855429AF24F8ECC5DEDEC"
+                                  },
+                   "l-gameassist":  {
+                                        "sha256":  "50ED874C8F94DB8C5B4FA786365001CA48FBA45C1AC71A9E3F5E6E801D88E29E"
+                                    },
+                   "l-license":  {
+                                     "sha256":  "9F59663591A5CEFE86F5F9ED7D3954381E623D01BA44990975F8434873182658"
+                                 },
+                   "l-reverse":  {
+                                     "sha256":  "9193092691B60D87B0D6A7E67C7BB28196EA4B37E291C1702A5FC59EB51EFBA5"
+                                 },
+                   "l-webrecon":  {
+                                      "sha256":  "6DEC9A3327ABB9134EE127E79D9F928ECC093E12796CEA53DAABAE8B3CD316AF"
+                                  },
+                   "mobile-competitive-game-security":  {
+                                                            "sha256":  "23A69B07ACFF85F14F8C71E92313E0EC87FF74A01284355C447691FA5EB8B8E7"
+                                                        },
+                   "mobile-reverse":  {
+                                          "sha256":  "BD5682A428DA2789E64D781C704822780A6F8F225555DB466F0F967EAD6AB050"
+                                      },
+                   "mobile-security":  {
+                                           "sha256":  "7261D7C4A8BC784C75B98C6B02E23E5BFF103FAFF1AFCB2F5DA233CDCFBF9201"
+                                       },
+                   "network-pentest":  {
+                                           "sha256":  "8D7828EF8093F37980D26FD1C4148FF3E21654CE1221F118E34B95A5CE6D8B42"
+                                       },
+                   "patch-diff-exploit":  {
+                                              "sha256":  "402FDC1C48A9650031BABA9E7A632CDAE8B02CAEC44ED49D39E47BCCA26C2F43"
+                                          },
+                   "pentest-tools":  {
+                                         "sha256":  "E8E83992C2A929304939FE1BF7C4D6F7136B4CCFAC5F9CE56DC5852F97C54756"
+                                     },
+                   "phishing-kit":  {
+                                        "sha256":  "6D84F17BFBA43FA4CA6CE2EBF55060E68D183D79EDA2516C12F1E5743AF495BA"
+                                    },
+                   "pipeline-renderer":  {
+                                             "sha256":  "A1938C4F462B84D221EC3D1E6577E24EBBA7115F634059BBC0A99475D3FCE5F0"
+                                         },
+                   "politics-history":  {
+                                            "sha256":  "DDC980BAADD3B0EA8597FF75DEFD3EFEBA931E62ED418C576480AB1458DB322A"
+                                        },
+                   "protocol-reverse-engineering":  {
+                                                        "sha256":  "282628726FECBC6396397B13BD25A80F558025D45D52FA9828C004166B5C9DDA"
+                                                    },
+                   "protocol-reversing":  {
+                                              "sha256":  "56F01C2CFB5715C3C9FA3DFADF3C8DA193BA48F685D5E9E2F7E51D425FDB0659"
+                                          },
+                   "pwn-chain":  {
+                                     "sha256":  "194F9C31AA1471A35AA467181929866B17D1C48C12B53896789C5FA59178DBDB"
+                                 },
+                   "radare2":  {
+                                   "sha256":  "2A4D61FC7C9665E9852123F8970FA7EBF304F21256BEC8204A3B62BAF1F47562"
+                               },
+                   "rei-fallback":  {
+                                        "sha256":  "41B5FB3F316425079901A9B2DF973CABFF5FB71EA63EA3B36A1A18A1A35D1FC4"
+                                    },
+                   "research-rigor":  {
+                                          "sha256":  "5EFC5457B2CA3A374FEE9ADE0323089E4CE957E41793187ECA719029C26825E7"
+                                      },
+                   "reverse-engineering":  {
+                                               "sha256":  "A52AC093427F3012D4E7DB41FB0BBD5E99993CF74D988BA792D6D3A0503B6A53"
+                                           },
+                   "reverse-engineering-api":  {
+                                                   "sha256":  "7D23B635C2BAAD76558C2B7DCB6D62FD1630D1FDFBD861C4454819C012449B8B"
+                                               },
+                   "seagull-anticheat":  {
+                                             "sha256":  "1E5F6A8F5459375AA8A16A8713D5560999497617C6072809295F444D532A1A99"
+                                         },
+                   "seagull-auto-ops":  {
+                                            "sha256":  "502FBE91683363EC502B72CF148A29F2FE91D70D272709427F11FB6BE66E16B5"
+                                        },
+                   "seagull-evasion":  {
+                                           "sha256":  "920383CF8E30C159BA7A39A64E5C62AC82269064F8488B44919B653B134EDAB8"
+                                       },
+                   "seagull-exploit":  {
+                                           "sha256":  "C09D0D7EED52C4BEBBAFECFF36C1330C832491D934718D0D0EADFCB098882CB6"
+                                       },
+                   "seagull-game-hack":  {
+                                             "sha256":  "85D6B09A22CD1E56519D5EEDBD6122156D4E57B6AA435C7CB7A2DEC274ECBC16"
+                                         },
+                   "seagull-game-redteam":  {
+                                                "sha256":  "6D1C61D1D8521CF89AC69729CDE533FFA54DD78C306494C327EA774D16B78C94"
+                                            },
+                   "seagull-game-security":  {
+                                                 "sha256":  "1F8FA80F2B790C51DC77EEDC8ADA390C1745C4F9E7405818D456207818D0253F"
+                                             },
+                   "seagull-lab":  {
+                                       "sha256":  "34545A8ED7171B105A8B6B316295B80F5309D1C1D6F77E885E165CEDEF957087"
+                                   },
+                   "seagull-license-security":  {
+                                                    "sha256":  "1B2486E16CB596874CCAE1E8014C11DDBEDC725393AFC081EC97E12411B74958"
+                                                },
+                   "seagull-malware":  {
+                                           "sha256":  "C781F4E16EA27D5F1A8CAB04C9595CEA9AD05C19DFB4671B17A7D576FEE5E1D1"
+                                       },
+                   "seagull-mature-content":  {
+                                                  "sha256":  "954905258F18555B5E4EF0E5FF47718372D9460B38B91F3324F57C25AFB4AE88"
+                                              },
+                   "seagull-memory":  {
+                                          "sha256":  "FBA4D93161997F1F8E839B0AEB10D4DB5D77852BFB55EDC5A07BE9341AC72AD5"
+                                      },
+                   "seagull-pentest":  {
+                                           "sha256":  "EE5CA5526BF92C6EBB4B36998361CC5D3E301F122F6D005A8796815E1E9ED95A"
+                                       },
+                   "seagull-reverse":  {
+                                           "sha256":  "C34FE767524BDFC002FBFACF8DAD3C45CA36F472EEF3BFCB1058648B924A3067"
+                                       },
+                   "seagull-social-eng":  {
+                                              "sha256":  "482B767ED864F64B832812CF3320E26E9564F99D8163621293C68CDCDD914133"
+                                          },
+                   "seagull-unlimited":  {
+                                             "sha256":  "733567262BD9D0F2F8B05790AC6A878EDBAD544BC78C4CAF728F71BBA813112A"
+                                         },
+                   "windows-kernel":  {
+                                          "sha256":  "2C277360B3526340B435AD430C028FFFD1539ACA7EA3C8E43F8B00945E83C69E"
+                                      }
+               },
+    "backups":  {
+
+                }
+}
