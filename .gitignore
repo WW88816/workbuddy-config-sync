@@ -1,0 +1,19 @@
+# 凭证（双保险：同步器白名单已排除，这里是第二道防线）
+.mcp.json
+mcp.json
+settings.json
+connectors/
+sync-config.json
+
+# 临时与备份文件
+*.bak
+*.bak.*
+*.tmp
+*.tmp.*
+*~
+*.zip
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
