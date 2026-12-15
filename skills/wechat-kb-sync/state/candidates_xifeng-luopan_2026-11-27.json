@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-27",
+  "fetched_at": "2026-11-27T12:44:48.435Z",
+  "accounts": [
+    {
+      "name": "西风的罗盘",
+      "source_type": "archive_index",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    }
+  ],
+  "articles": [],
+  "failures": []
+}

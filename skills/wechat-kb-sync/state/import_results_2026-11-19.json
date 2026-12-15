@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-19",
+  "kb_id": "ima_kb_o2Eth9GT",
+  "folder_id": "ima_kb_o2Eth9GT",
+  "batches": [
+    {
+      "urls": [
+        "https://mp.weixin.qq.com/s/FAfBhjuno9zouMdg8bTc6w"
+      ],
+      "code": 0
+    }
+  ],
+  "imported": [
+    {
+      "url": "https://mp.weixin.qq.com/s/FAfBhjuno9zouMdg8bTc6w",
+      "id": "1c854c21b27eef75",
+      "media_id": "wechatarticle_cls1_7e99bdde02ec591b8fcbbfc68f1fa117_f519fa70a40d6ab8ea5f46af03814ff9"
+    }
+  ],
+  "failed": []
+}

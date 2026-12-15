@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-09",
+  "kb_id": "ima_kb_o2Eth9GT",
+  "folder_id": "ima_kb_o2Eth9GT",
+  "batches": [
+    {
+      "urls": [
+        "https://mp.weixin.qq.com/s/HBwoVtLPVq8n_b1vXvQAxQ",
+        "https://mp.weixin.qq.com/s/tOuKehm3uzlaItZ2DqppjQ"
+      ],
+      "code": 0
+    }
+  ],
+  "imported": [
+    {
+      "url": "https://mp.weixin.qq.com/s/HBwoVtLPVq8n_b1vXvQAxQ",
+      "id": "65afd23de7c3c3d3",
+      "media_id": "wechatarticle_cls1_7e99bdde02ec591b8fcbbfc68f1fa117_deb1d49fa2dfaa0d49409d2a8861174d"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s/tOuKehm3uzlaItZ2DqppjQ",
+      "id": "850690cbfda69838",
+      "media_id": "wechatarticle_cls1_7e99bdde02ec591b8fcbbfc68f1fa117_826e86187db268273fcb30cbb38021c2"
+    }
+  ],
+  "failed": []
+}

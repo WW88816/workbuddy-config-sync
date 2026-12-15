@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-29",
+  "fetched_at": "2026-11-29T10:34:27.601Z",
+  "accounts": [
+    {
+      "name": "记忆承载",
+      "source_type": "archive_index",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "记忆承载3",
+      "source_type": "archive_index",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "人间罗盘",
+      "source_type": "archive_index",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "西风的罗盘",
+      "source_type": "archive_index",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "卢克文工作室",
+      "source_type": "wechat_list",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "云海观星社",
+      "source_type": "hanfeng_list",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    }
+  ],
+  "articles": [],
+  "failures": []
+}

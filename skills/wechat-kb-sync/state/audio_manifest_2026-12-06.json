@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T11:01:07.436Z",
+  "docs_dir": "E:\\WorkBuddy\\Claw\\wechat-articles-docs",
+  "audio_dir": "E:\\WorkBuddy\\Claw\\wechat-articles-audio",
+  "count": 3,
+  "articles": [
+    {
+      "id": "ad95318ffb2213c0",
+      "account": "记忆承载",
+      "title": "孙割会破产么？人类从此进入修真文明的黑暗森林",
+      "url": "https://jiyichengzai.com/articles/2026/12/20261205-696c09585fd8/",
+      "publish_time": "2026-12-05",
+      "md": "E:\\WorkBuddy\\Claw\\wechat-articles-docs\\记忆承载\\2026\\2026-12-06_孙割会破产么？人类从此进入修真文明的黑暗森林_ad95318ffb2213c0.md",
+      "mp3": "E:\\WorkBuddy\\Claw\\wechat-articles-audio\\记忆承载\\2026\\2026-12-06_孙割会破产么？人类从此进入修真文明的黑暗森林_ad95318ffb2213c0.mp3",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "9995a39a06ef25da",
+      "account": "记忆承载",
+      "title": "重点不在AI能否破解数字币密钥，重点在于：钱，还存不存在？",
+      "url": "https://jiyichengzai.com/articles/2026/12/20261205-e03a249eef46/",
+      "publish_time": "2026-12-05",
+      "md": "E:\\WorkBuddy\\Claw\\wechat-articles-docs\\记忆承载\\2026\\2026-12-06_重点不在AI能否破解数字币密钥，重点在于：钱，还存不存在？_9995a39a06ef25da.md",
+      "mp3": "E:\\WorkBuddy\\Claw\\wechat-articles-audio\\记忆承载\\2026\\2026-12-06_重点不在AI能否破解数字币密钥，重点在于：钱，还存不存在？_9995a39a06ef25da.mp3",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "e3f6bd138cef33a9",
+      "account": "云海观星社",
+      "title": "<a href=\"http://hanfeng1918.com/baijia/172054.html\">卢克文工作室：请不要跟有钱人共情|2026-12-06</a>",
+      "url": "http://hanfeng1918.com/baijia/172054.html",
+      "publish_time": "2026-12-06",
+      "md": "E:\\WorkBuddy\\Claw\\wechat-articles-docs\\云海观星社\\2026\\2026-12-06__a href=_http___hanfeng1918.com_baijia_172054.html__卢克文工作室：请不要跟有钱人共情_2026-12-06__a__e3f6bd138cef33a9.md",
+      "mp3": "E:\\WorkBuddy\\Claw\\wechat-articles-audio\\云海观星社\\2026\\2026-12-06__a href=_http___hanfeng1918.com_baijia_172054.html__卢克文工作室：请不要跟有钱人共情_2026-12-06__a__e3f6bd138cef33a9.mp3",
+      "date": "2026-12-06"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "7984cf6260c38ac4",
+      "title": "中国铁路的百年荣辱",
+      "reason": "无正文，不生成音频"
+    }
+  ]
+}

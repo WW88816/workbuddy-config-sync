@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-05",
+  "kb_id": "ima_kb_o2Eth9GT",
+  "folder_id": "ima_kb_o2Eth9GT",
+  "batches": [
+    {
+      "urls": [
+        "http://hanfeng1918.com/baijia/171958.html"
+      ],
+      "code": 0
+    }
+  ],
+  "imported": [
+    {
+      "url": "http://hanfeng1918.com/baijia/171958.html",
+      "id": "4b9252e25c73f8a8",
+      "media_id": "weburl_cls1_7e99bdde02ec591b8fcbbfc68f1fa117_40aaa48f0d913603a80ba9d5fd31e83d"
+    }
+  ],
+  "failed": []
+}

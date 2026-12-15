@@ -1,0 +1,96 @@
+{
+  "accounts": [
+    {
+      "name": "记忆承载",
+      "enabled": true,
+      "note": "公众号 __biz=MzU0MjYwNDU2Mw==；使用 jiyichengzai 档案索引 jiyichengzai bucket，全量历史且每日更新",
+      "source": {
+        "type": "archive_index",
+        "index_url": "https://jiyichengzai.com/data/articles-index.json",
+        "base_url": "https://jiyichengzai.com",
+        "source_bucket": "jiyichengzai",
+        "include_paid": true
+      }
+    },
+    {
+      "name": "记忆承载3",
+      "enabled": true,
+      "note": "公众号 __biz=MzU3NDc5Nzc0NQ==；使用 jiyichengzai.com 静态档案索引，按 sourceBuckets 过滤，入库使用档案页标注的微信原文链接",
+      "source": {
+        "type": "archive_index",
+        "index_url": "https://jiyichengzai.com/data/articles-index.json",
+        "base_url": "https://jiyichengzai.com",
+        "source_bucket": "jiyichengzai-3",
+        "include_paid": true
+      }
+    },
+    {
+      "name": "人间罗盘",
+      "enabled": true,
+      "note": "碧树西风旗下付费号人间罗盘；档案索引 renjian-luopan 桶",
+      "source": {
+        "type": "archive_index",
+        "index_url": "https://jiyichengzai.com/data/articles-index.json",
+        "base_url": "https://jiyichengzai.com",
+        "source_bucket": "renjian-luopan",
+        "include_paid": true
+      }
+    },
+    {
+      "name": "西风的罗盘",
+      "enabled": true,
+      "note": "碧树西风旗下付费号西风的罗盘；档案索引 xifeng-luopan 桶",
+      "source": {
+        "type": "archive_index",
+        "index_url": "https://jiyichengzai.com/data/articles-index.json",
+        "base_url": "https://jiyichengzai.com",
+        "source_bucket": "xifeng-luopan",
+        "include_paid": true
+      }
+    },
+    {
+      "name": "卢克文工作室",
+      "enabled": true,
+      "note": "公众号 __biz=MzIwMzAwMzQxNw==；归档列表来自 sushengbuhuo/blog，正文抓微信原文（需微信内置浏览器 UA）；归档覆盖至 2024-01",
+      "source": {
+        "type": "wechat_list",
+        "list_url": "https://api.github.com/repos/sushengbuhuo/blog/contents/docs/wechat/%E5%85%AC%E4%BC%97%E5%8F%B7%E5%8D%A2%E5%85%8B%E6%96%87%E5%B7%A5%E4%BD%9C%E5%AE%A4%E5%8E%86%E5%8F%B2%E6%96%87%E7%AB%A0%E5%88%97%E8%A1%A8.md?ref=main",
+        "exclude_authors": ["电商广告", "产品推广"]
+      }
+    },
+    {
+      "name": "云海观星社",
+      "enabled": true,
+      "note": "卢克文工作室启用的新号（__biz=Mzk5MDY3MDM0NA==）；原大号归档止于 2024-01，2025-2026 文章由汉风1918 聚合页补齐。仅取 2025-01-01 起文章，避免与原卢克文工作室归档重复",
+      "source": {
+        "type": "hanfeng_list",
+        "base_url": "http://hanfeng1918.com/lukewen",
+        "pages": 12,
+        "min_date": "2025-01-01"
+      }
+    },
+    {
+      "name": "碧树西风·付费合辑",
+      "enabled": true,
+      "note": "碧树西风付费内容兜底桶 paid（166 条，其中 149 条同时归属四个正号，靠 URL 去重跳过）。用于补齐仅标 paid、未归入任何号桶的文章，示例：2026-12-04《黎曼猜想都被突破了》。必须排在四个正号之后，避免抢占归属",
+      "source": {
+        "type": "archive_index",
+        "index_url": "https://jiyichengzai.com/data/articles-index.json",
+        "base_url": "https://jiyichengzai.com",
+        "source_bucket": "paid",
+        "include_paid": true
+      }
+    },
+    {
+      "name": "待读文章",
+      "enabled": false,
+      "note": "单篇手动入库示例；需要时把 enabled 改为 true 并填入 mp.weixin.qq.com 文章链接",
+      "source": {
+        "type": "urls",
+        "urls": [
+          "https://mp.weixin.qq.com/s/N-8Fj2vbiS25-51XWca7ug"
+        ]
+      }
+    }
+  ]
+}

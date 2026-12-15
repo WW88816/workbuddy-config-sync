@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-30",
+  "kb_id": "ima_kb_o2Eth9GT",
+  "folder_id": "ima_kb_o2Eth9GT",
+  "batches": [
+    {
+      "urls": [
+        "https://jiyichengzai.com/articles/2026/11/20261130-d203c33c216c/",
+        "https://jiyichengzai.com/articles/2026/11/20261130-6df12f0aee42/",
+        "http://hanfeng1918.com/baijia/171385.html"
+      ],
+      "code": 0
+    }
+  ],
+  "imported": [
+    {
+      "url": "https://jiyichengzai.com/articles/2026/11/20261130-d203c33c216c/",
+      "id": "1d126af7daeee59e",
+      "media_id": "weburl_cls1_7e99bdde02ec591b8fcbbfc68f1fa117_f824156d8b7513586f3a3a4a92f99c2f"
+    },
+    {
+      "url": "https://jiyichengzai.com/articles/2026/11/20261130-6df12f0aee42/",
+      "id": "c2df413e9c6bc5c2",
+      "media_id": "weburl_cls1_7e99bdde02ec591b8fcbbfc68f1fa117_b3bb0bdaf94db739743af26b304bf110"
+    },
+    {
+      "url": "http://hanfeng1918.com/baijia/171385.html",
+      "id": "ddb16ec4d5ab6e7f",
+      "media_id": "weburl_cls1_7e99bdde02ec591b8fcbbfc68f1fa117_a8e1d591c4322a386714264014108052"
+    }
+  ],
+  "failed": []
+}

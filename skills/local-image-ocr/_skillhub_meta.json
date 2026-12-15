@@ -1,0 +1,21 @@
+{
+  "name": "本地离线图片识字（OCR）",
+  "installedAt": 1792586630493,
+  "source": "marketplace",
+  "version": "1.0.9",
+  "skillId": "skill_2111415577104265216",
+  "pay_mode": 0,
+  "examples_zh": [
+    "这张截图里的文字帮我提取出来",
+    "把这批扫描件识别成可复制文字",
+    "识别一下这张照片上的字，带上坐标"
+  ],
+  "examples_en": [
+    "Extract the text from this screenshot",
+    "OCR these scanned documents into copyable text",
+    "Read the text in this photo and give me the boxes"
+  ],
+  "description_zh": "本机离线图片识字技能：本地部署 PP-OCRv3（DB 检测 + 方向分类 + CTC 识别），推理全程在本机 GPU、图片不外传、不按次计费。当用户发来图片、截图、扫描件、照片，要识别或提取里面的文字、截图取字、扫描件转文字、拍照转文字时使用。目录可递归批量，结果为文本框坐标 + 文字 + 置信度；水平文本稳定，旋转/竖排文本是已知短板会明示。触发词：图片识字、图片转文字、提取图中文字、截图取字、截图转文字、扫描件识别、扫描件转文字、拍照转文字、OCR、识别图片里的字、图片文字识别、发票识别、截图提取文字、image OCR、image to text、extract text from image、screenshot to text、scan to text。",
+  "description_en": "Offline image text recognition skill: read Chinese/English text out of images with a locally deployed PP-OCRv3 model (DB detection + orientation classification + CTC recognition) on your own GPU — images never leave the machine and there is no per-call fee; recursive folder batches supported. Use it when the user sends an image, screenshot, scan or photo and wants the text extracted, e.g. screenshot to text, scan to txt, extract text from image, read on-screen text. Outputs boxes + text + confidence; horizontal text is reliable while rotated/vertical text is a known gap and reported honestly. Trigger words: image OCR, image to text, extract text from image, screenshot to text, scan to text, photo to text, OCR, read text in image.",
+  "iconSource": "letter:auto"
+}

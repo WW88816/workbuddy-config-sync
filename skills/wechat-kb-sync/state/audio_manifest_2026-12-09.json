@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T11:01:02.897Z",
+  "docs_dir": "E:\\WorkBuddy\\Claw\\wechat-articles-docs",
+  "audio_dir": "E:\\WorkBuddy\\Claw\\wechat-articles-audio",
+  "count": 2,
+  "articles": [
+    {
+      "id": "65afd23de7c3c3d3",
+      "account": "记忆承载",
+      "title": "人类看似有80亿，内门弟子不过8千万，而巴菲特就一个，还会死",
+      "url": "https://mp.weixin.qq.com/s/HBwoVtLPVq8n_b1vXvQAxQ",
+      "publish_time": "2026-12-08",
+      "md": "E:\\WorkBuddy\\Claw\\wechat-articles-docs\\记忆承载\\2026\\2026-12-09_人类看似有80亿，内门弟子不过8千万，而巴菲特就一个，还会死_65afd23de7c3c3d3.md",
+      "mp3": "E:\\WorkBuddy\\Claw\\wechat-articles-audio\\记忆承载\\2026\\2026-12-09_人类看似有80亿，内门弟子不过8千万，而巴菲特就一个，还会死_65afd23de7c3c3d3.mp3",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "850690cbfda69838",
+      "account": "记忆承载3",
+      "title": "未来什么相当于2000年的房地产？很简单，收破烂",
+      "url": "https://mp.weixin.qq.com/s/tOuKehm3uzlaItZ2DqppjQ",
+      "publish_time": "2026-12-08",
+      "md": "E:\\WorkBuddy\\Claw\\wechat-articles-docs\\记忆承载3\\2026\\2026-12-09_未来什么相当于2000年的房地产？很简单，收破烂_850690cbfda69838.md",
+      "mp3": "E:\\WorkBuddy\\Claw\\wechat-articles-audio\\记忆承载3\\2026\\2026-12-09_未来什么相当于2000年的房地产？很简单，收破烂_850690cbfda69838.mp3",
+      "date": "2026-12-09"
+    }
+  ],
+  "skipped": []
+}
